@@ -23,6 +23,9 @@ Operating a continuous stirred-tank bioreactor requires balancing volumetric pro
   * `numpy.where` & `pandas.DataFrame` – Regime classification (*Substrate-Limited*, *Optimal Production*, *Washout Failure*) and CSV export.
   * `matplotlib.pyplot.subplots` – Two-panel visualization dashboard.
 
+## Data Source
+The dataset was generated synthetically using the Monod kinetic model. No experimental laboratory measurements were collected. Gaussian noise was added to simulate possible variations in sensor measurements.
+
 ## Key Results
 * **Optimal Dilution Rate (D_opt):** `0.4502 1/h`
 * **Maximum Volumetric Productivity (P_max):** `2.0475 g/L/h`
@@ -62,3 +65,4 @@ Executing the script prints the optimal and critical dilution rates to the conso
 - **Merve Bayrak** – Module 3 (Washout Detection & Productivity Optimization)
 - **Alim Rojar Aybaz** – Module 4 (Operating Regime Classification & Data Summary)
 - **Elif Nur Ayhan** – Module 5 (Process Visualization Dashboard)
+
