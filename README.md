@@ -33,7 +33,7 @@ Operating a continuous stirred-tank bioreactor requires balancing volumetric pro
 
 ## Repository Structure
 * `main.py` – Integrated executable script combining all five project modules.
-* `chemostat_regime_summary.csv` – Structured output dataset with steady-state concentrations, sensor readings, and regime labels.
+* [chemostat_regime_summary.csv](chemostat_regime_summary.csv) – Structured output dataset with steady-state concentrations, sensor readings, and regime labels.
 * `dashboard.png` – Two-panel figure showing steady-state curves, sensor scatter points, volumetric productivity, and critical thresholds.
 * `requirements.txt` – List of required Python libraries.
 
@@ -58,7 +58,7 @@ Executing the script prints the optimal and critical dilution rates to the conso
 
 ## Team Members & Contributions
 * **Hilal Aygör** – Module 1 (Kinetic Setup & Sensor Simulation), GitHub Repository 
-* **Fatma Nur** – Module 2 (Steady-State Mass Balance Solver)
-* **Alim** – Module 3 (Washout Detection & Productivity Optimization)
-* **Elif Nur** – Module 4 (Operating Regime Classification & Data Summary)
-* **Merve** – Module 5 (Process Visualization Dashboard)
+* **Fatma Nur Aydın** – Module 2 (Steady-State Mass Balance Solver)
+* **Alim Rojar Aybaz** – Module 3 (Washout Detection & Productivity Optimization)
+* **Elif Nur Ayhan** – Module 4 (Operating Regime Classification & Data Summary)
+* **Merve Bayrak** – Module 5 (Process Visualization Dashboard)
