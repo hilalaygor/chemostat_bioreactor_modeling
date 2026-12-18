@@ -36,7 +36,7 @@ The dataset was generated synthetically using the Monod kinetic model. No experi
 
 ## Repository Structure
 * `main.py` – Integrated executable script combining all five project modules.
-* [chemostat_regime_summary.csv](chemostat_regime_summary.csv) – Structured output dataset with steady-state concentrations, sensor readings, and regime labels.
+* [chemostat_regime_summary.csv](chemostat_regime_summary.csv) –  Structured output dataset containing dilution rates, theoretical steady-state biomass and substrate concentrations, volumetric productivity, and operating regime labels.
 * `dashboard.png` – Two-panel figure showing steady-state curves, sensor scatter points, volumetric productivity, and critical thresholds.
 * `requirements.txt` – List of required Python libraries.
 
