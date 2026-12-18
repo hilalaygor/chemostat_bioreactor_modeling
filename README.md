@@ -1,7 +1,7 @@
 # chemostat_bioreactor_modeling
 # Steady-State Modeling, Washout Detection, and Productivity Optimization in a Chemostat Bioreactor
 
-This repository contains the Python computational pipeline developed for the **INF112 – MBG624** term project. The project models continuous chemostat bioreactor dynamics under Monod kinetics, simulates realistic laboratory sensor noise, identifies critical washout thresholds, and optimizes volumetric productivity.
+This repository contains the Python computational pipeline developed for the INF112 – MBG624 term project. The project models the steady-state behavior of a continuous chemostat bioreactor under Monod kinetics, simulates Gaussian sensor noise, determines the critical washout limit, and optimizes volumetric biomass productivity.
 
 ## Project Objectives
 Operating a continuous stirred-tank bioreactor requires balancing volumetric productivity (P = D · X*) against cell washout (X* → 0). The core objectives of this project are to:
@@ -19,7 +19,7 @@ Operating a continuous stirred-tank bioreactor requires balancing volumetric pro
 * **Computational Methods:**
   * `numpy.linspace` & `numpy.random.normal` – Dilution rate grid generation and reproducible Gaussian sensor noise simulation (`seed=42`).
   * `scipy.optimize.fsolve` – Numerical root-finding for coupled nonlinear mass balances (validated against analytical solutions).
-  * `scipy.optimize.minimize_scalar` & `numpy.gradient` – Bounded optimization for D_opt and gradient-based washout detection for D_crit.
+  * scipy.optimize.minimize_scalar – Bounded optimization to determine D_opt and P_max. The critical washout limit (D_crit) is calculated analytically using the Monod equation. numpy.gradient is used to analyze changes in steady-state biomass concentration
   * `numpy.where` & `pandas.DataFrame` – Regime classification (*Substrate-Limited*, *Optimal Production*, *Washout Failure*) and CSV export.
   * `matplotlib.pyplot.subplots` – Two-panel visualization dashboard.
 
@@ -57,8 +57,8 @@ python main.py
 Executing the script prints the optimal and critical dilution rates to the console, saves the summary table as `chemostat_regime_summary.csv`, and generates the two-panel dashboard figure.
 
 ## Team Members & Contributions
-* **Hilal Aygör** – Module 1 (Kinetic Setup & Sensor Simulation), GitHub Repository 
-* **Fatma Nur Aydın** – Module 2 (Steady-State Mass Balance Solver)
-* **Alim Rojar Aybaz** – Module 3 (Washout Detection & Productivity Optimization)
-* **Elif Nur Ayhan** – Module 4 (Operating Regime Classification & Data Summary)
-* **Merve Bayrak** – Module 5 (Process Visualization Dashboard)
+- **Hilal Aygör** – Module 1 (Kinetic Setup & Sensor Simulation), GitHub Repository and main.py Integration
+- **Fatma Nur Aydın** – Module 2 (Steady-State Mass Balance Solver)
+- **Merve Bayrak** – Module 3 (Washout Detection & Productivity Optimization)
+- **Alim Rojar Aybaz** – Module 4 (Operating Regime Classification & Data Summary)
+- **Elif Nur Ayhan** – Module 5 (Process Visualization Dashboard)
